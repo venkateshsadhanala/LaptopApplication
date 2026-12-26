@@ -19,4 +19,7 @@ public class LaptopEntity {
 	private String village;
 	private String street;
 	private String phno;
+	private String aadharName;
+	private String pancardName;
+	private String rationcardName;
 }
